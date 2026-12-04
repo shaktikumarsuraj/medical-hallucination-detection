@@ -1,0 +1,243 @@
+MEDICAL CHATBOT HALLUCINATION DETECTION COMPLETE PROJECT ROADMAP
+========================================
+
+PROJECT DETAILS
+
+Project Name : Medical Chatbot Hallucination Detection Python : 3.14.7
+Project Path: C:-hallucination-detection-hallucination-detection
+
+PROJECT GOAL
+
+Build an evidence-grounded medical answer verification prototype. The
+system will examine claims made in a medical chatbot answer, retrieve
+relevant evidence from PubMedQA contexts, and classify each claim as:
+
+1.  SUPPORTED
+2.  CONTRADICTED
+3.  INSUFFICIENT EVIDENCE
+
+This is a research/prototype tool, not a substitute for professional
+medical judgment or clinical validation.
+
+TECHNOLOGY STACK (PLANNED)
+
+-   Python 3.14.7
+-   Pandas and NumPy
+-   NLTK
+-   spaCy
+-   Sentence Transformers
+-   all-MiniLM-L6-v2
+-   Cross-Encoder / NLI
+-   nli-deberta-v3-small
+-   Streamlit
+-   Git and GitHub
+
+PHASE 1 - PROJECT FOUNDATION
+
+STATUS: COMPLETED
+
+-   Set up Python environment and dependencies.
+-   Created project folder structure.
+-   Downloaded PubMedQA dataset.
+-   Set up Git and GitHub repository.
+-   Committed and pushed initial project files.
+
+PHASE 2 - DATASET UNDERSTANDING AND EDA
+
+STATUS: COMPLETED
+
+-   Inspected dataset structure and columns.
+-   Checked missing values and data types.
+-   Checked duplicate records.
+-   Analysed question and context lengths.
+-   Analysed answer sentence counts.
+-   Completed initial dataset quality checks and EDA.
+
+Do not repeat this phase unless a later issue requires a targeted check.
+
+PHASE 3 - TEXT PREPROCESSING AND SENTENCE SEGMENTATION
+
+STATUS: IN PROGRESS
+
+3.1 NLTK - Installed NLTK. - Downloaded punkt_tab. - Tested sentence
+tokenization. - Tested decimal values such as 2.5 and 3.14. - Tested
+medical abbreviations and observed that e.g. can cause incorrect
+sentence splitting.
+
+3.2 spaCy - spaCy version 3.8.18 is installed. - NEXT TASK: Install the
+English model en_core_web_sm. - Load the model and test sentence
+segmentation. - Test abbreviations such as Dr., e.g., and i.e. - Test
+decimal values such as 2.5 and 3.14. - Compare spaCy results with
+NLTK. - Decide on the most suitable sentence segmentation approach based
+on tests.
+
+3.3 Text cleaning - Handle extra whitespace and newlines. - Remove empty
+sentences where appropriate. - Normalize text carefully. - Preserve
+medical meaning, punctuation, numbers, and units. - Avoid aggressive
+cleaning that could change clinical meaning.
+
+PHASE 4 - DATASET PREPARATION AND CHUNKING
+
+STATUS: UPCOMING
+
+-   Segment each medical context into sentences.
+-   Create chunks using the planned initial size of 3 sentences.
+-   Start with non-overlapping chunks.
+-   Consider overlap later as an experiment, not as an assumption.
+-   Preserve metadata such as record ID, chunk ID, and sentence
+    position.
+-   Keep a traceable link from every chunk to its original context.
+
+PHASE 5 - SEMANTIC EMBEDDINGS
+
+STATUS: UPCOMING
+
+-   Learn what embeddings represent and why they are useful.
+-   Load all-MiniLM-L6-v2.
+-   Convert context chunks into numerical vectors.
+-   Convert answer claims into vectors.
+-   Understand vector dimensions and cosine similarity.
+-   Check embedding outputs and reproducibility.
+
+PHASE 6 - EVIDENCE RETRIEVAL (RAG RETRIEVAL COMPONENT)
+
+STATUS: UPCOMING
+
+-   Take a medical answer and divide it into individual claims.
+-   Embed each claim.
+-   Search the prepared context-chunk embeddings.
+-   Retrieve the top-K relevant evidence chunks.
+-   Keep the source record and chunk metadata with each result.
+-   Evaluate whether retrieval finds useful evidence.
+
+Important distinction: Retrieval finds potentially relevant evidence.
+Retrieval similarity alone does not prove that a claim is true or false.
+
+PHASE 7 - NATURAL LANGUAGE INFERENCE (NLI)
+
+STATUS: UPCOMING
+
+Planned model: cross-encoder/nli-deberta-v3-small
+
+For each claim: - Premise: retrieved medical evidence. - Hypothesis: the
+answer claim.
+
+Expected NLI classes: - Entailment: evidence supports the claim. -
+Contradiction: evidence conflicts with the claim. - Neutral: evidence
+does not establish either conclusion.
+
+Test the model on carefully constructed examples and inspect its class
+mapping and confidence scores. Do not assume that a high score
+automatically means clinical correctness.
+
+PHASE 8 - DECISION ENGINE
+
+STATUS: UPCOMING
+
+-   Combine retrieval results and NLI outputs.
+-   Define transparent decision rules and thresholds.
+-   Aggregate evidence across multiple retrieved chunks.
+-   Produce a claim-level status: SUPPORTED, CONTRADICTED, or
+    INSUFFICIENT EVIDENCE.
+-   Produce an answer-level summary from claim-level results.
+-   Treat missing or weak evidence as insufficient, not automatically
+    false.
+-   Record the evidence and reasoning behind each decision.
+
+PHASE 9 - EVALUATION AND TESTING
+
+STATUS: UPCOMING
+
+Evaluate: - Accuracy - Precision - Recall - F1-score - Confusion matrix
+
+Test cases: - Supported claims - Contradicted claims - Claims with
+insufficient evidence - Medical abbreviations - Decimal values - Long
+answers - Answers containing multiple claims - Retrieval failures and
+irrelevant evidence
+
+Data-splitting precautions: - Use a reproducible split. - Keep records
+separated across train/test or development/test partitions. - Avoid
+placing chunks from the same source record in different splits. - Check
+for data leakage. - Document dataset limitations and label mapping.
+
+PHASE 10 - STREAMLIT APPLICATION
+
+STATUS: UPCOMING
+
+Build a simple interface with: - Medical question input. - Chatbot
+answer input. - Verify button. - Claim-level verification results. -
+Retrieved evidence display. - NLI labels and confidence scores. -
+Overall answer-level summary.
+
+Clearly display that this is a research prototype and not a clinical
+decision support system.
+
+PHASE 11 - DOCUMENTATION AND GITHUB
+
+STATUS: UPCOMING
+
+-   Write a clear README.
+-   Explain the problem and project objective.
+-   Document the architecture and workflow.
+-   Document setup and installation steps.
+-   Document dataset source and attribution.
+-   Document model choices and versions.
+-   Include evaluation results and limitations.
+-   Add architecture diagrams and application screenshots.
+-   Keep requirements and run instructions reproducible.
+-   Commit meaningful changes regularly.
+
+PHASE 12 - FINAL DELIVERABLE
+
+STATUS: FINAL MILESTONE
+
+A working prototype that: 1. Accepts a medical chatbot answer. 2. Splits
+the answer into claims. 3. Retrieves relevant PubMedQA evidence. 4. Runs
+NLI between evidence and claims. 5. Produces claim-level and
+answer-level verification labels. 6. Shows supporting evidence and
+evaluation information. 7. Includes clear documentation and reproducible
+setup instructions.
+
+HIGH-LEVEL SYSTEM FLOW
+
+Medical question + chatbot answer | v Text preprocessing | v Claim
+extraction | v Semantic embeddings | v Evidence retrieval | v NLI
+verification | v Decision engine | v SUPPORTED / CONTRADICTED /
+INSUFFICIENT | v Results in Streamlit UI
+
+WORKING RULES FOR THIS PROJECT
+
+1.  Work one step at a time.
+2.  Explain the concept before implementation.
+3.  Explain every code block line by line and why it is needed.
+4.  Never assume code ran successfully; wait for the user’s output.
+5.  Preserve existing files and folder structure.
+6.  Do not repeat completed EDA.
+7.  Keep the work reproducible and record important versions/settings.
+8.  Test each component before moving to the next phase.
+9.  Prefer technically justified decisions over shortcuts.
+10. Do not claim clinical reliability without appropriate validation.
+
+EXACT CURRENT STOPPING POINT
+
+-   Python version: 3.14.7
+-   spaCy version: 3.8.18 (confirmed)
+-   NLTK sentence tokenization tests: completed
+-   English spaCy model installation: NOT YET CONFIRMED
+
+NEXT ACTION
+
+In the Jupyter Notebook, run:
+
+import sys !“{sys.executable}” -m spacy download en_core_web_sm
+
+Why: - import sys gives access to the current Python interpreter
+information. - sys.executable identifies the Python executable used by
+this notebook. - Quotes protect a path containing spaces on Windows. -
+-m spacy download runs spaCy’s model downloader. - en_core_web_sm is
+spaCy’s small English language model.
+
+Wait for the command output. Do not assume installation succeeded. Then
+load the model and test it before proceeding.
+
+END OF ROADMAP
