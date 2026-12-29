@@ -1,0 +1,10 @@
+{
+  "baseline_balanced_acc": 0.68,
+  "best_meta_acc": 0.68,
+  "best_tau": null,
+  "pred_counts": {
+    "yes": 64,
+    "no": 31,
+    "maybe": 5
+  }
+}

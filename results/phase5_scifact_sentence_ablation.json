@@ -1,0 +1,13 @@
+{
+  "n": 225,
+  "whole_abstract_top1_mean_entail": 0.167,
+  "whole_abstract_top1_mean_contradict": 0.2159,
+  "sentence_top1_max_entail_mean": 0.2309,
+  "sentence_top1_max_contradict_mean": 0.4776,
+  "sentence_top3_max_entail_mean": 0.3051,
+  "sentence_top3_max_contradict_mean": 0.6913,
+  "top3_gold_hit_rate": 0.5822,
+  "sentence_top3_max_entail_when_gold_hit": 0.3404,
+  "sentence_top3_max_contradict_when_gold_hit": 0.7095,
+  "elapsed_sec": 76.6
+}

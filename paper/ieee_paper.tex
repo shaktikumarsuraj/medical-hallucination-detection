@@ -1,0 +1,193 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{url}
+
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+
+\begin{document}
+
+\title{Uncertainty-Aware Biomedical Retrieval-Augmented Generation with Claim Verification and Selective Abstention}
+
+\author{\IEEEauthorblockN{Shakti Kumar Suraj}
+\IEEEauthorblockA{\textit{Department of Computer Science and Engineering} \\
+\textit{Indian Institute of Information Technology Ranchi}\\
+India \\
+Email: shaktikumarsuraj24@example.com}
+}
+
+\maketitle
+
+\begin{abstract}
+Large language models (LLMs) deployed in biomedical question answering risk producing overconfident or unsupported clinical conclusions when relying solely on parametric weights or imperfectly aligned literature. We present an end-to-end, reproducible biomedical Retrieval-Augmented Generation (RAG) framework executed locally on consumer hardware (NVIDIA RTX 4050, 6\,GB VRAM) that integrates sparse lexical retrieval (BM25), dense biomedical embeddings (\texttt{S-PubMedBert-MS-MARCO}), Reciprocal Rank Fusion (RRF) with cross-encoder reranking (\texttt{ms-marco-MiniLM-L-6-v2}), 4-bit instruction generation (\texttt{Qwen2.5-3B-Instruct}), claim-level Natural Language Inference (\texttt{DeBERTa-v3-base-mnli-fever-anli}), and multi-signal calibrated selective abstention. On held-out \texttt{pubmedqa\_test} ($n=500$), retrieval grounding increases categorical verdict accuracy by more than $3.6\times$ over parametric generation ($0.1260$ to $0.4640$) with $96.0\%$ inline \texttt{[DOC k]} citation compliance. Crucially, fitting an $L_2$-regularized multi-signal risk calibrator strictly on \texttt{pubmedqa\_cal} ($n=100$) reduces the Area Under the Risk-Coverage Curve (AURC) on \texttt{pubmedqa\_test} from $0.5163$ (uncalibrated heuristic) and $0.5574$ (NLI-only risk) to $0.4110$ (Error AUROC $0.7105$), elevating answered accuracy from $0.4640$ at $100\%$ coverage to $0.6029$ at $70\%$ coverage. Finally, sentence-level NLI ablation on \texttt{scifact\_dev} ($n=225$) demonstrates that decomposing abstracts into sentences substantially sharpens entailment ($0.1670$ to $0.3051$) and contradiction ($0.2159$ to $0.6913$) detection over whole-abstract premises.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Biomedical Retrieval-Augmented Generation, Hallucination Detection, Selective Abstention, Natural Language Inference, Uncertainty Calibration, PubMedQA, SciFact.
+\end{IEEEkeywords}
+
+\section{Introduction}
+Biomedical decision support systems require both verifiable grounding in peer-reviewed literature and disciplined abstention when supporting evidence is ambiguous, contradictory, or absent \cite{jin2019pubmedqa,wadden2020fact}. While Retrieval-Augmented Generation (RAG) \cite{lewis2020retrieval} reduces reliance on static parametric memory, compact quantized LLMs suitable for local, privacy-preserving deployment on consumer GPUs remain vulnerable to systematic label biases and fluent, partially entailed hallucinations.
+
+In high-stakes biomedical domains, forcing a categorical answer (\texttt{yes}, \texttt{no}, or \texttt{maybe}) on every query introduces unacceptable clinical risk. Selective prediction \cite{geifman2017selective} addresses this limitation by equipping the pipeline with a calibrated risk estimator capable of abstaining on high-uncertainty responses. However, post-hoc verification using Natural Language Inference (NLI) entailment alone often fails to detect categorical reasoning errors when a generator produces grammatically faithful summaries yet chooses an incorrect final verdict.
+
+In this paper, we build and evaluate a fully local, reproducible biomedical RAG and selective abstention architecture executed on a single 6\,GB VRAM GPU. Our primary contributions are:
+\begin{enumerate}
+    \item \textbf{Leakage-Controlled Hybrid Biomedical RAG Pipeline:} A two-stage retrieval architecture combining BM25 and \texttt{S-PubMedBert-MS-MARCO} via Reciprocal Rank Fusion (RRF) and cross-encoder reranking over a 50,000-abstract corpus with verified zero cross-split leakage.
+    \item \textbf{Multi-Signal Selective Abstention Calibration:} We demonstrate that single-signal NLI risk degrades selective accuracy, whereas an $L_2$-regularized risk calibrator combining NLI signals, cross-mode agreement, verdict ambiguity, and lexical hedging lowers AURC to $0.4110$ and boosts answered accuracy to $60.29\%$ at $70\%$ coverage.
+    \item \textbf{Diagnostic Error & Granularity Ablations:} We uncover two dominant failure modes in 3B biomedical generators---over-prediction of \texttt{maybe} ($11.28\%$ precision) and asymmetric affirmative (\texttt{yes}) bias---and prove via \texttt{scifact\_dev} ablations that sentence-level premise decomposition more than triples contradiction sensitivity over whole-abstract NLI.
+\end{enumerate}
+
+\section{Datasets and Anti-Leakage Protocol}
+To ensure strict separation between development, risk calibration, and final evaluation, all splits were grouped by source document identifiers and audited programmatically:
+\begin{itemize}
+    \item \textbf{PubMedQA (\texttt{pqa\_labeled}) \cite{jin2019pubmedqa}:} Partitioned by unique \texttt{pmid} into \texttt{train} ($n=300$), \texttt{dev} ($n=100$), \texttt{cal} ($n=100$), and held-out \texttt{test} ($n=500$). All ground-truth \texttt{long\_answer} fields were strictly stripped from both prompts and retrieval documents to prevent answer leakage.
+    \item \textbf{SciFact \cite{wadden2020fact}:} Grouped by cited \texttt{doc\_id} into \texttt{train} ($n=884$) and \texttt{dev} ($n=225$) to benchmark external evidence retrieval and claim verification.
+    \item \textbf{50k Biomedical Corpus (\texttt{corpus\_50k.jsonl}):} Constructed from all 6,183 PubMedQA and SciFact evidence abstracts combined with sampled \texttt{pqa\_artificial} contexts (excluding \texttt{long\_answer}). External HealthVer repository mirrors returned HTTP 404 during acquisition and are documented as a dataset availability constraint.
+    \item \textbf{Automated Leakage Audit:} Programmatic verification confirmed $0$ cross-split \texttt{pmid} overlaps and $0$ exact cross-split text overlaps across all partitions.
+\end{itemize}
+
+\section{System Methodology}
+
+\subsection{Two-Stage Hybrid Retrieval and Reranking}
+Given a biomedical query $q$, we retrieve top-50 lexical candidates via \texttt{BM25Okapi} and top-50 dense cosine candidates using \texttt{pritamdeka/S-PubMedBert-MS-MARCO} \cite{deka2022evidence}. Candidate rankings are merged using Reciprocal Rank Fusion (RRF):
+\begin{equation}
+\text{RRF}(d) = \frac{1}{k + r_{\text{BM25}}(d)} + \frac{1}{k + r_{\text{Dense}}(d)}, \quad k = 60.
+\end{equation}
+The top-20 fused candidates are scored jointly with $q$ using \texttt{cross-encoder/ms-marco-MiniLM-L-6-v2} to select top-$K$ abstracts ($K=3$ for generation conditioning; $K=10$ for retrieval metrics).
+
+\subsection{Citation-Grounded Generation}
+We deploy \texttt{Qwen/Qwen2.5-3B-Instruct} quantized to 4-bit NormalFloat (NF4) with FP16 compute on an NVIDIA RTX 4050 (6\,GB VRAM) using deterministic greedy decoding. The prompt instructs the generator to synthesize a concise two-sentence answer grounded strictly in the retrieved contexts with inline \texttt{[DOC 1]}, \texttt{[DOC 2]}, or \texttt{[DOC 3]} citations, concluding with a structured verdict (\texttt{yes}, \texttt{no}, or \texttt{maybe}).
+
+\subsection{Claim-Level NLI Verification}
+Each generated RAG response is stripped of its trailing verdict line and inline citation tags, segmented into atomic sentences $\{c_1, \dots, c_m\}$, and paired against the concatenated text of its cited abstract(s) $P_j$ using \texttt{MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli} \cite{laurer2024less}. For each claim $c_j$, the NLI model outputs entailment $p_{\text{ent}}(P_j, c_j)$ and contradiction $p_{\text{con}}(P_j, c_j)$, averaged across claims to produce response-level support and contradiction scores.
+
+\subsection{Multi-Signal Calibrated Selective Abstention}
+Rather than relying on an uncalibrated NLI threshold, we construct a 9-dimensional uncertainty feature vector $\mathbf{x}_i$ capturing: (1) $1 - \bar{p}_{\text{ent}}$, (2) $\bar{p}_{\text{con}}$, (3) negative net NLI margin $-(\bar{p}_{\text{ent}} - \bar{p}_{\text{con}})$, (4) cross-mode disagreement $\mathbb{I}[v_{\text{RAG}} \neq v_{\text{Alone}}]$, (5) ambiguous verdict indicator $\mathbb{I}[v_{\text{RAG}} = \text{maybe}]$, (6) unformatted verdict indicator, (7) missing citation indicator, (8) lexical hedging flag (\textit{unclear, insufficient, inconclusive, limited, uncertain}), and (9) normalized response length.
+
+An $L_2$-regularized logistic regression risk estimator ($C=0.25$) is fit exclusively on \texttt{pubmedqa\_cal} ($n=100$) to predict error probability $r(\mathbf{x}_i) = P(\hat{y}_i \neq y_i \mid \mathbf{x}_i)$. Queries with $r(\mathbf{x}_i) > \tau$ are abstained. Selective performance is evaluated using Area Under the Risk-Coverage Curve (AURC) and Error AUROC on held-out \texttt{pubmedqa\_test}.
+
+\section{Experimental Results}
+
+\subsection{Retrieval and Grounded Generation Performance}
+Table~\ref{tab:gen_results} compares parametric generation (\texttt{LLM-Alone}) against retrieval-grounded generation (\texttt{LLM+RAG}) across PubMedQA splits. Grounding yields consistent gains of $+21.0$ to $+33.8$ percentage points, achieving $0.4640$ verdict accuracy and $96.0\%$ citation presence on held-out \texttt{pubmedqa\_test}.
+
+\begin{table}[t]
+\caption{Generation and Claim Verification Across PubMedQA Splits}
+\label{tab:gen_results}
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Split ($n$)} & \textbf{LLM-Alone} & \textbf{LLM+RAG} & \textbf{Cite Rate} & \textbf{Mean Entail.} & \textbf{Mean Contra.} \\
+\midrule
+\texttt{pubmedqa\_cal} (100) & 0.1300 & 0.3700 & 0.9300 & 0.4155 & 0.0512 \\
+\texttt{pubmedqa\_dev} (100) & 0.1900 & 0.4000 & 0.9300 & 0.4158 & 0.0615 \\
+\texttt{pubmedqa\_test} (500) & \textbf{0.1260} & \textbf{0.4640} & \textbf{0.9600} & 0.4119 & 0.0476 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\subsection{Selective Abstention and Risk-Coverage Evaluation}
+Table~\ref{tab:abstention} summarizes selective prediction performance on \texttt{pubmedqa\_test} ($n=500$). Both NLI-only risk ($\text{AURC}=0.5574$) and the uncalibrated Phase~4 heuristic ($\text{AURC}=0.5163$) underperform random ordering because fluent summaries mask incorrect categorical decisions. In contrast, the multi-signal risk calibrator fit on \texttt{pubmedqa\_cal} achieves an AURC of $\mathbf{0.4110}$ and Error AUROC of $\mathbf{0.7105}$, improving answered accuracy monotonically from $0.4640$ ($100\%$ coverage) to $\mathbf{0.6029}$ ($70\%$ coverage).
+
+\begin{table}[t]
+\caption{Selective Abstention Risk-Coverage Comparison on \texttt{pubmedqa\_test} ($n=500$)}
+\label{tab:abstention}
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+\textbf{Risk Scoring Method} & \textbf{AURC}$\downarrow$ & \textbf{AUROC}$\uparrow$ & \textbf{100\%} & \textbf{90\%} & \textbf{80\%} & \textbf{70\%} & \textbf{60\%} \\
+\midrule
+Random Baseline & 0.5092 & 0.5265 & 0.4640 & 0.4689 & 0.4675 & 0.4686 & 0.4700 \\
+NLI-Only Risk & 0.5574 & 0.4430 & 0.4640 & 0.4600 & 0.4425 & 0.4286 & 0.4067 \\
+Uncalibrated Heuristic & 0.5163 & 0.4606 & 0.4640 & 0.4578 & 0.4425 & 0.4257 & 0.4133 \\
+\textbf{Calibrated Multi-Signal} & \textbf{0.4110} & \textbf{0.7105} & \textbf{0.4640} & \textbf{0.5133} & \textbf{0.5575} & \textbf{0.6029} & \textbf{0.5933} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\subsection{External Retrieval and Sentence-Level NLI on SciFact}
+Whereas PubMedQA exhibits $1.0000$ Recall@5 due to gold abstract inclusion in the 50k corpus, \texttt{scifact\_dev} ($n=225$) provides a realistic external stress test, achieving $\text{Recall@5}=0.6756$, $\text{Recall@10}=0.7600$, $\text{MRR@10}=0.5413$, and $\text{nDCG@10}=0.5893$. As shown in Table~\ref{tab:scifact}, decomposing retrieved abstracts into individual sentences avoids premise dilution and dramatically increases NLI sensitivity.
+
+\begin{table}[t]
+\caption{Sentence-Level NLI Premise Granularity Ablation on \texttt{scifact\_dev} ($n=225$)}
+\label{tab:scifact}
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcc}
+\toprule
+\textbf{NLI Premise Granularity} & \textbf{Mean Max Entail.} & \textbf{Mean Max Contra.} \\
+\midrule
+Whole-Abstract Top-1 Premise & 0.1670 & 0.2159 \\
+Sentence-Level Top-1 Abstract & 0.2309 & 0.4776 \\
+Sentence-Level Top-3 Abstracts & 0.3051 & 0.6913 \\
+\textbf{Sentence-Level Top-3 (Gold Hit, 58.2\%)} & \textbf{0.3404} & \textbf{0.7095} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\section{Error Analysis and Prompt Sensitivity Ablation}
+Diagnostic inspection of \texttt{pubmedqa\_test} predictions reveals three key findings:
+\begin{enumerate}
+    \item \textbf{Over-Prediction of \texttt{maybe}:} The generator predicted \texttt{maybe} on $133/500$ test instances with only $0.1128$ precision (compared to $44$ gold \texttt{maybe} cases). Consequently, $\mathbb{I}[v_{\text{RAG}}=\text{maybe}]$ (learned weight $+0.7579$) and lexical hedging ($+0.2178$) emerged as the strongest risk indicators.
+    \item \textbf{Asymmetric Affirmative (\texttt{yes}) Bias:} Gold \texttt{yes} instances achieved $0.7040$ accuracy ($195/277$), whereas gold \texttt{no} instances achieved only $0.1229$ ($22/179$) due to strong affirmative prior bias ($326$ predicted \texttt{yes} vs.\ $41$ predicted \texttt{no}).
+    \item \textbf{Prompt Sensitivity Ablation (\texttt{v1} vs.\ \texttt{v2}):} Table~\ref{tab:prompt_ablation} reports an ablation testing explicit contrastive decision rules and secondary verdict-token logit probing (\texttt{v2}). Explicitly enumerating conditions for \texttt{maybe} induced severe anchor bias in the 3B model, shifting predictions to $73\%$ \texttt{maybe} on \texttt{dev} and $69\%$ on \texttt{cal}, reducing accuracy from $0.4000$ to $0.2800$. Retaining concise \texttt{v1} prompting paired with post-hoc multi-signal calibration proved markedly more robust.
+\end{enumerate}
+
+\begin{table}[t]
+\caption{Prompt Sensitivity Ablation on \texttt{pubmedqa\_dev} and \texttt{pubmedqa\_cal}}
+\label{tab:prompt_ablation}
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+\textbf{Prompt Variant} & \textbf{\texttt{dev} Acc ($n=100$)} & \textbf{\texttt{cal} Acc ($n=100$)} & \textbf{\texttt{dev} Dist (\texttt{yes/no/maybe})} \\
+\midrule
+\textbf{v1 (Concise 2-Sentence + Verdict)} & \textbf{0.4000} & \textbf{0.3700} & Balanced (\texttt{yes}-leaning) \\
+v2 (Contrastive Rules + Logit Probe) & 0.2800 & 0.2200 & $16 / 11 / 73$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\section{Limitations and Future Work}
+First, evaluating PubMedQA over a closed 50k corpus containing gold abstracts yields ceiling retrieval recall ($1.0000$); benchmarking on unindexed open-domain biomedical corpora remains an important extension. Second, while multi-signal calibration substantially improves selective accuracy, mitigating the generator's underlying affirmative bias on negative clinical findings warrants class-balanced preference optimization and distribution-free conformal risk guarantees.
+
+\section{Conclusion}
+We presented a resource-efficient, locally reproducible biomedical RAG and selective abstention pipeline capable of running end-to-end on a 6\,GB consumer GPU. Our experiments show that hybrid retrieval improves verdict accuracy by $+33.8$ percentage points over parametric generation, while $L_2$-regularized multi-signal risk calibration reduces AURC to $0.4110$ and lifts answered accuracy to $60.29\%$ at $70\%$ coverage.
+
+\begin{thebibliography}{9}
+\bibitem{jin2019pubmedqa}
+Q. Jin, B. Dhingra, Z. Liu, W. W. Cohen, and X. Lu, ``PubMedQA: A Dataset for Biomedical Research Question Answering,'' in \emph{Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP)}, 2019, pp. 2567--2577.
+
+\bibitem{wadden2020fact}
+D. Wadden, S. Lin, K. Lo, L. L. Wang, M. van Zuylen, A. Cohan, and H. Hajishirzi, ``Fact or Fiction: Verifying Scientific Claims,'' in \emph{Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP)}, 2020, pp. 7534--7550.
+
+\bibitem{lewis2020retrieval}
+P. Lewis et al., ``Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks,'' in \emph{Adv. Neural Inf. Process. Syst. (NeurIPS)}, vol. 33, 2020, pp. 9459--9474.
+
+\bibitem{geifman2017selective}
+Y. Geifman and R. El-Yaniv, ``Selective Classification for Deep Neural Networks,'' in \emph{Adv. Neural Inf. Process. Syst. (NeurIPS)}, vol. 30, 2017, pp. 4878--4887.
+
+\bibitem{deka2022evidence}
+P. Deka, A. Jurek-Loughrey, and P. Deepak, ``Evidence Extraction to Validate Medical Claims in Fake News Detection,'' in \emph{Int. Conf. Health Inf. Sci.}, 2022, pp. 3--15.
+
+\bibitem{laurer2024less}
+M. Laurer, W. van Atteveldt, A. Casas, and K. Welbers, ``Less Annotating, More Classifying: Addressing the Data Scarcity Issue of Supervised Machine Learning with Deep Transfer Learning and BERT-NLI,'' \emph{Political Analysis}, vol. 32, no. 1, pp. 84--100, 2024.
+\end{thebibliography}
+
+\end{document}

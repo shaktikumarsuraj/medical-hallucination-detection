@@ -1,0 +1,114 @@
+{
+  "pubmedqa_test_verdict_breakdown": {
+    "predicted_verdicts": {
+      "yes": {
+        "count": 326,
+        "acc": 0.5982
+      },
+      "no": {
+        "count": 41,
+        "acc": 0.5366
+      },
+      "maybe": {
+        "count": 133,
+        "acc": 0.1128
+      },
+      "unknown": {
+        "count": 0,
+        "acc": 0.0
+      }
+    },
+    "gold_verdicts": {
+      "yes": {
+        "count": 277,
+        "acc": 0.704
+      },
+      "no": {
+        "count": 179,
+        "acc": 0.1229
+      },
+      "maybe": {
+        "count": 44,
+        "acc": 0.3409
+      }
+    }
+  },
+  "dev_calibrated_risk": {
+    "signal": "Calibrated_MultiSignal_Risk (dev)",
+    "baseline_acc": 0.4,
+    "AURC_lower_is_better": 0.451,
+    "error_AUROC_higher_is_better": 0.7083,
+    "answered_acc_at_coverage": {
+      "cov_100": 0.4,
+      "cov_90": 0.4333,
+      "cov_80": 0.45,
+      "cov_70": 0.5,
+      "cov_60": 0.5333
+    }
+  },
+  "test_comparison": [
+    {
+      "signal": "1_Random_Baseline (AURC = error rate)",
+      "baseline_acc": 0.464,
+      "AURC_lower_is_better": 0.5092,
+      "error_AUROC_higher_is_better": 0.5265,
+      "answered_acc_at_coverage": {
+        "cov_100": 0.464,
+        "cov_90": 0.4689,
+        "cov_80": 0.4675,
+        "cov_70": 0.4686,
+        "cov_60": 0.47
+      }
+    },
+    {
+      "signal": "2_Phase4_Heuristic_Risk",
+      "baseline_acc": 0.464,
+      "AURC_lower_is_better": 0.5163,
+      "error_AUROC_higher_is_better": 0.4606,
+      "answered_acc_at_coverage": {
+        "cov_100": 0.464,
+        "cov_90": 0.4578,
+        "cov_80": 0.4425,
+        "cov_70": 0.4257,
+        "cov_60": 0.4133
+      }
+    },
+    {
+      "signal": "3_NLI_Only_Risk",
+      "baseline_acc": 0.464,
+      "AURC_lower_is_better": 0.5574,
+      "error_AUROC_higher_is_better": 0.443,
+      "answered_acc_at_coverage": {
+        "cov_100": 0.464,
+        "cov_90": 0.46,
+        "cov_80": 0.4425,
+        "cov_70": 0.4286,
+        "cov_60": 0.4067
+      }
+    },
+    {
+      "signal": "4_Calibrated_MultiSignal_Risk (fit on cal)",
+      "baseline_acc": 0.464,
+      "AURC_lower_is_better": 0.411,
+      "error_AUROC_higher_is_better": 0.7105,
+      "answered_acc_at_coverage": {
+        "cov_100": 0.464,
+        "cov_90": 0.5133,
+        "cov_80": 0.5575,
+        "cov_70": 0.6029,
+        "cov_60": 0.5933
+      }
+    }
+  ],
+  "learned_feature_weights": {
+    "1-entail": 0.048,
+    "contradict": 0.1408,
+    "-net_nli": 0.0888,
+    "1-llm_agree": -0.4991,
+    "is_maybe": 0.7579,
+    "is_unknown": 0.0,
+    "no_cite": -0.0266,
+    "hedge_word": 0.2178,
+    "ans_len": -0.0168
+  }
+}

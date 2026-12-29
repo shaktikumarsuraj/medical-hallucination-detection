@@ -1,0 +1,18 @@
+{
+  "source": "notebook_output_recovery",
+  "notebook_path": "c:\\Users\\acer\\Desktop\\minor\\med_hallucination_rag\\notebooks\\phase11_qwen7b_qlora_pubmedqa.ipynb",
+  "split": "pqa_labeled[900:1000]",
+  "n": 100,
+  "final_acc_pct": 77.0,
+  "curve_pct": {
+    "20": 65.0,
+    "40": 75.0,
+    "60": 76.67,
+    "80": 75.0,
+    "100": 77.0
+  },
+  "gold_raw": "{'no': 37, 'yes': 51, 'maybe': 12}",
+  "pred_raw": "{'no': 34, 'yes': 66}",
+  "has_saved_outputs": true,
+  "per_row_records_available": false
+}

@@ -1,0 +1,702 @@
+[
+  {
+    "idx": 0,
+    "gold": "B",
+    "pred": "A",
+    "correct": 0,
+    "answer": "The resident should ensure the patient is informed and the tendon injury is accurately documented, rather than conceal a medical error. Final Answer: A"
+  },
+  {
+    "idx": 1,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "Cisplatin can cause tinnitus and sensorineural hearing loss, and its antitumor effect is due to cross-linking DNA. Final Answer: D"
+  },
+  {
+    "idx": 2,
+    "gold": "B",
+    "pred": "B",
+    "correct": 1,
+    "answer": "Recent catheterization followed by livedo reticularis, eosinophilia, acute kidney injury, and intravascular cholesterol clefts indicates cholesterol embolization. Final Answer: B"
+  },
+  {
+    "idx": 3,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "The phosphorylated glucosamine dimer with six fatty acids is lipid A, indicating gram-negative endotoxin causing septic shock with DIC; a lactose-fermenting gram-negative rod such as *E coli* forms pink colonies on MacConkey agar. Final Answer: D"
+  },
+  {
+    "idx": 4,
+    "gold": "B",
+    "pred": "B",
+    "correct": 1,
+    "answer": "Bilateral itchy, watery eyes with seasonal sneezing indicate allergic conjunctivitis, best treated with topical ketotifen. Final Answer: B"
+  },
+  {
+    "idx": 5,
+    "gold": "D",
+    "pred": "A",
+    "correct": 0,
+    "answer": "Cocaine-induced coronary vasospasm is treated with a calcium-channel blocker such as diltiazem, while beta blockers risk worsening vasoconstriction. Final Answer: A"
+  },
+  {
+    "idx": 6,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "Unilateral hydroureteronephrosis in a patient with peripheral artery disease suggests ureteral compression by a common iliac artery aneurysm. Final Answer: C"
+  },
+  {
+    "idx": 7,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "After PCI for acute coronary syndrome, clopidogrel should be added to aspirin for dual antiplatelet therapy to prevent stent thrombosis. Final Answer: C"
+  },
+  {
+    "idx": 8,
+    "gold": "B",
+    "pred": "B",
+    "correct": 1,
+    "answer": "Active or recurrent pelvic inflammatory disease is a contraindication to copper IUD placement, whereas the other conditions do not preclude a nonhormonal IUD. Final Answer: B"
+  },
+  {
+    "idx": 9,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "Nail pitting is characteristic of psoriasis and may accompany silvery plaques on extensor surfaces; Final Answer: A"
+  },
+  {
+    "idx": 10,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "A reactive HIV screening test is confirmed with an HIV-1/HIV-2 antibody differentiation immunoassay. Final Answer: D"
+  },
+  {
+    "idx": 11,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "JAK2-positive primary myelofibrosis with symptomatic splenomegaly and constitutional symptoms is treated with the JAK inhibitor ruxolitinib. Final Answer: D"
+  },
+  {
+    "idx": 12,
+    "gold": "B",
+    "pred": "B",
+    "correct": 1,
+    "answer": "Merlin mutation on chromosome 22 indicates neurofibromatosis type 2, which increases the risk of meningiomas. Final Answer: B"
+  },
+  {
+    "idx": 13,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "Standing decreases venous return and triggers reflex tachycardia, shortening diastolic filling time; the murmur is consistent with aortic stenosis. Final Answer: D"
+  },
+  {
+    "idx": 14,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "Rotavirus has a segmented genome, allowing coinfecting strains to exchange genome segments through reassortment and form a viable novel strain. Final Answer: C"
+  },
+  {
+    "idx": 15,
+    "gold": "B",
+    "pred": "B",
+    "correct": 1,
+    "answer": "A calcified gallbladder mass suggests porcelain gallbladder, which is associated with gallbladder carcinoma and warrants excluding cancer first. Final Answer: B"
+  },
+  {
+    "idx": 16,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "IL-4 promotes B-cell class switching to IgE, reducing its activity can lessen allergen-triggered asthma. Final Answer: D"
+  },
+  {
+    "idx": 17,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "The researcher selected controls with the same age, socioeconomic background, and family history as the BRUE cases, which is matching to control confounding. Final Answer: D"
+  },
+  {
+    "idx": 18,
+    "gold": "B",
+    "pred": "B",
+    "correct": 1,
+    "answer": "Positional pleuritic chest pain with a pericardial friction rub indicates acute pericarditis, best treated with ibuprofen plus colchicine (and gastroprotection if indicated). Final Answer: B"
+  },
+  {
+    "idx": 19,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "His somnolence, slurred speech, ataxia, and diminished reflexes are disproportionate to a blood alcohol level of 0.04%, suggesting benzodiazepine intoxication. Final Answer: D"
+  },
+  {
+    "idx": 20,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "Prior radiation therapy can increase the risk of secondary non-Hodgkin lymphoma, including diffuse large B-cell lymphoma; Final Answer: C"
+  },
+  {
+    "idx": 21,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "A left-to-right shunting ventricular septal defect causes feeding-related heart failure symptoms and is associated with 22q11 deletion; Final Answer: A"
+  },
+  {
+    "idx": 22,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "Acute fever, cough, and myalgias after exposure in the Mississippi River valley with a positive polysaccharide antigen and intracellular dimorphic fungi are characteristic of Histoplasma capsulatum infection. Final Answer: C"
+  },
+  {
+    "idx": 23,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "Pneumonia developing after a week in the hospital is hospital-acquired, for which *Staphylococcus aureus* is a common cause. Final Answer: D"
+  },
+  {
+    "idx": 24,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "Lethargy, reduced respiratory rate, and absent wheezing indicate a silent chest from impending respiratory failure, requiring immediate intubation and mechanical ventilation; Final Answer: A"
+  },
+  {
+    "idx": 25,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "Failure of the nitroblue tetrazolium test with recurrent catalase-positive infections indicates chronic granulomatous disease due to defective respiratory burst. Final Answer: D"
+  },
+  {
+    "idx": 26,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "Barking cough, hoarseness, and inspiratory stridor indicate croup, which classically shows subglottic narrowing (the steeple sign) on radiography. Final Answer: D"
+  },
+  {
+    "idx": 27,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "Rifampin induces hepatic CYP3A4, increasing metabolism and lowering serum levels of ethinylestradiol and progestins, which can reduce oral contraceptive efficacy; Final Answer: A"
+  },
+  {
+    "idx": 28,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "The acute weakness and diminished reflexes after bloody diarrheal illness suggest Guillain-Barr\u00e9 syndrome, which classically causes elevated CSF protein with a normal cell count. Final Answer: D"
+  },
+  {
+    "idx": 29,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "The flexible forefoot adduction with a neutral heel that corrects on stimulation is benign metatarsus adductus, which usually resolves spontaneously, so reassurance is appropriate. Final Answer: C"
+  },
+  {
+    "idx": 30,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "Fever, right upper quadrant tenderness, leukocytosis, and nonvisualization of the gallbladder despite tracer passage into the bowel indicate acute cholecystitis due to cystic duct obstruction. Final Answer: D"
+  },
+  {
+    "idx": 31,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "Increased ventricular wall stiffness raises filling pressure and causes diastolic dysfunction, leading to dyspnea and palpitations. Final Answer: C"
+  },
+  {
+    "idx": 32,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "Delayed aplastic anemia causing pancytopenia is a rare toxicity of chloramphenicol, which she likely received for meningitis; Final Answer: D"
+  },
+  {
+    "idx": 33,
+    "gold": "B",
+    "pred": "B",
+    "correct": 1,
+    "answer": "Prominent gastric rugae, parietal cell atrophy, weight loss, and edema suggest M\u00e9n\u00e9trier disease due to proliferation of mucus-producing cells. Final Answer: B"
+  },
+  {
+    "idx": 34,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "Despite normalized glucose, the anion gap remains elevated, so continue insulin with IV fluids, add dextrose to prevent hypoglycemia, and replace potassium as needed. Final Answer: A"
+  },
+  {
+    "idx": 35,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "Nail pitting and scalp psoriasis with asymmetric knee arthritis and back pain are characteristic of psoriatic arthritis. Final Answer: A"
+  },
+  {
+    "idx": 36,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "Proximal weakness that improves with exercise, autonomic bladder dysfunction, and poor response to anticholinesterase therapy suggest Lambert-Eaton syndrome associated with small cell lung carcinoma. Final Answer: D"
+  },
+  {
+    "idx": 37,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "Persistent diarrhea, oral candidiasis, and severe RSV infection in an infant suggest severe combined immunodeficiency due to defective T-cell function; Final Answer: A"
+  },
+  {
+    "idx": 38,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "The therapeutic index is the dose causing toxicity in 50% of patients divided by the dose effective in 50% (approximately 80 mg/30 mg = 2.67). Final Answer: D"
+  },
+  {
+    "idx": 39,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "Fluent speech and intact comprehension with impaired repetition indicate conduction aphasia due to damage to the arcuate fasciculus. Final Answer: A"
+  },
+  {
+    "idx": 40,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "Her obesity, oligomenorrhea, acne, hirsutism, and impaired glucose tolerance are characteristic of polycystic ovarian syndrome. Final Answer: C"
+  },
+  {
+    "idx": 41,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "Bilateral sensory loss with preserved reflexes and normal ABPI suggests diabetic peripheral neuropathy, whose progression is best limited by strict glycemic control. Final Answer: C"
+  },
+  {
+    "idx": 42,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "The abnormal quadruple screen suggests trisomy 21, which is associated with duodenal atresia causing bilious vomiting and failure to pass meconium. Final Answer: A"
+  },
+  {
+    "idx": 43,
+    "gold": "B",
+    "pred": "B",
+    "correct": 1,
+    "answer": "The coronary sinus contains blood after maximal myocardial oxygen extraction, giving it the lowest oxygen content at rest and during exercise; Final Answer: B"
+  },
+  {
+    "idx": 44,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "Her age, multiparity, heavy bleeding, and progressive dysmenorrhea are most consistent with adenomyosis, which typically causes a uniformly enlarged, globular uterus. Final Answer: A"
+  },
+  {
+    "idx": 45,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "The high-anion-gap metabolic acidosis, acute kidney injury, and likely calcium oxalate crystalluria suggest ethylene glycol poisoning, so administer fomepizole to inhibit alcohol dehydrogenase. Final Answer: D"
+  },
+  {
+    "idx": 46,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "The absolute risk reduction is (210 \u2212 134)/1,500 = 0.0507, giving an NNT of 1/0.0507 \u2248 20. Final Answer: C"
+  },
+  {
+    "idx": 47,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "Exertional calf claudication with absent pedal pulses but preserved femoral pulses localizes peripheral arterial disease to the femoropopliteal segment. Final Answer: A"
+  },
+  {
+    "idx": 48,
+    "gold": "B",
+    "pred": "B",
+    "correct": 1,
+    "answer": "A fetal autopsy is the most appropriate next step to identify the cause of an otherwise unexplained stillbirth. Final Answer: B"
+  },
+  {
+    "idx": 49,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "Type II pneumocytes proliferate after alveolar injury and can differentiate into type I cells to restore the alveolar lining. Final Answer: C"
+  },
+  {
+    "idx": 50,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "Ionizing radiation kills cancer cells primarily by causing double-stranded DNA breaks. Final Answer: D"
+  },
+  {
+    "idx": 51,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "Hypertension with hypokalemia and metabolic alkalosis suggests mineralocorticoid-mediated potassium and hydrogen loss from aldosterone excess. Final Answer: A"
+  },
+  {
+    "idx": 52,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "Conjugated hyperbilirubinemia with bilirubinuria, low urobilinogen, and pruritus indicates impaired bile excretion. Final Answer: D"
+  },
+  {
+    "idx": 53,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "Galantamine increases acetylcholine and can cause cholinergic gastrointestinal symptoms, which are treated with the muscarinic antagonist atropine. Final Answer: C"
+  },
+  {
+    "idx": 54,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "Involuntary lip-smacking, mouth-pursing, and blinking after months of haloperidol use are characteristic of tardive dyskinesia. Final Answer: A"
+  },
+  {
+    "idx": 55,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "The pruritic, sharply demarcated groin rash with peripheral scale and sparing of the scrotum suggests tinea cruris, confirmed by KOH examination of skin scrapings. Final Answer: A"
+  },
+  {
+    "idx": 56,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "Risperidone blocks D\u2082 receptors in the tuberoinfundibular pathway, increasing prolactin and raising the risk of gynecomastia; Final Answer: C"
+  },
+  {
+    "idx": 57,
+    "gold": "B",
+    "pred": "B",
+    "correct": 1,
+    "answer": "Tampon-associated toxic shock syndrome is caused by TSST-1, a superantigen that activates T cells by binding the variable \u03b2 region of the T-cell receptor. Final Answer: B"
+  },
+  {
+    "idx": 58,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "The recent bloody diarrheal illness followed by schistocytic hemolytic anemia, thrombocytopenia, and acute kidney injury is characteristic of hemolytic uremic syndrome. Final Answer: C"
+  },
+  {
+    "idx": 59,
+    "gold": "A",
+    "pred": "C",
+    "correct": 0,
+    "answer": "Her normal BMI with recurrent self-induced vomiting is consistent with bulimia nervosa, and patients may have a history of both anorexia nervosa and bulimia nervosa; Final Answer: C"
+  },
+  {
+    "idx": 60,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "The stepwise fever, initial constipation followed by diarrhea, rose spots, and hepatosplenomegaly after travel to Indonesia are characteristic of typhoid fever caused by Salmonella typhi; Final Answer: C"
+  },
+  {
+    "idx": 61,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "Metronidazole can inhibit aldehyde dehydrogenase, causing acetaldehyde accumulation and a disulfiram-like reaction after alcohol consumption; Final Answer: A"
+  },
+  {
+    "idx": 62,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "At 16 weeks, hemoglobin 11.1 g/dL is above the second-trimester anemia threshold, so this is consistent with physiologic hemodilution and requires no further testing. Final Answer: D"
+  },
+  {
+    "idx": 63,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "Postoperative urinary retention is likely due to anesthesia and anticholinergic/opioid medications, so bladder catheterization is the next step. Final Answer: A"
+  },
+  {
+    "idx": 64,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "The removable white pseudomembranes with erythematous mucosa indicate oral candidiasis, treated with nystatin, which disrupts fungal cell-membrane permeability. Final Answer: A"
+  },
+  {
+    "idx": 65,
+    "gold": "B",
+    "pred": "B",
+    "correct": 1,
+    "answer": "His persistent nocturnal back pain and history of lung cancer suggest vertebral metastases, which commonly appear as lytic lesions on imaging. Final Answer: B"
+  },
+  {
+    "idx": 66,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "The child has a potentially life-threatening surgical emergency, so treatment should proceed under the emergency exception to informed consent. Final Answer: C"
+  },
+  {
+    "idx": 67,
+    "gold": "B",
+    "pred": "B",
+    "correct": 1,
+    "answer": "Neonatal thyrotoxicosis with goiter, tachycardia, irritability, and poor weight gain is caused by transplacental passage of maternal stimulatory TSH receptor antibodies, which can persist after thyroidectomy. Final Answer: B"
+  },
+  {
+    "idx": 68,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "After an acute esophageal variceal bleed, a nonselective beta blocker such as nadolol is indicated to reduce portal pressure and prevent rebleeding. Final Answer: D"
+  },
+  {
+    "idx": 69,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "Because the 2-cm lesion lacks the venous or delayed washout required for imaging diagnosis of hepatocellular carcinoma, obtain a liver biopsy. Final Answer: A"
+  },
+  {
+    "idx": 70,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "Fever and new hepatic encephalopathy in a patient with cirrhosis and ascites suggest spontaneous bacterial peritonitis as the precipitating factor. Final Answer: A"
+  },
+  {
+    "idx": 71,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "Blunt chest trauma with chest pain and elevated troponin and wedge pressure is most consistent with myocardial contusion; Final Answer: A"
+  },
+  {
+    "idx": 72,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "The rising creatinine with oliguria, low urine sodium, and bland urine in decompensated cirrhosis suggests hepatorenal syndrome, for which liver transplantation is the definitive treatment among these options. Final Answer: C"
+  },
+  {
+    "idx": 73,
+    "gold": "B",
+    "pred": "B",
+    "correct": 1,
+    "answer": "Her weight loss, heat intolerance, tachycardia, and tremor indicate hyperthyroidism, for which methimazole treats excess thyroid hormone production. Final Answer: B"
+  },
+  {
+    "idx": 74,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "The pruritic hypopigmented patches spreading across his upper trunk after travel to a warm, humid climate suggest tinea versicolor, confirmed by a potassium hydroxide preparation showing yeast and hyphae. Final Answer: C"
+  },
+  {
+    "idx": 75,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "The high-pitched mewing cry, microcephaly, and developmental delay are characteristic of cri-du-chat syndrome caused by a deletion on chromosome 5. Final Answer: A"
+  },
+  {
+    "idx": 76,
+    "gold": "B",
+    "pred": "B",
+    "correct": 1,
+    "answer": "A firm, immobile vaginal mass with postmenopausal spotting is concerning for malignancy and requires tissue diagnosis with biopsy. Final Answer: B"
+  },
+  {
+    "idx": 77,
+    "gold": "B",
+    "pred": "B",
+    "correct": 1,
+    "answer": "Elevated transferrin saturation and ferritin with second- and third-MCP arthropathy indicate hemochromatosis-associated CPP crystal deposition; Final Answer: B"
+  },
+  {
+    "idx": 78,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "Severe neonatal cyanosis, a single loud S2, an egg-shaped heart, and need for atrial septostomy indicate transposition of the great vessels. Final Answer: C"
+  },
+  {
+    "idx": 79,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "A full-thickness right ventricular wound requires immediate surgical repair with interrupted pledgeted polypropylene sutures to control bleeding while minimizing tissue tearing; Final Answer: C."
+  },
+  {
+    "idx": 80,
+    "gold": "B",
+    "pred": "B",
+    "correct": 1,
+    "answer": "Chronic productive cough in a heavy smoker with edema suggests chronic bronchitis, which causes mucous gland enlargement and a Reid index greater than 50%; Final Answer: B"
+  },
+  {
+    "idx": 81,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "Follicular lymphoma with t(14;18) overexpresses antiapoptotic BCL-2, suppressing intrinsic-pathway activation of caspase-9. Final Answer: A"
+  },
+  {
+    "idx": 82,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "Acral lentiginous melanoma is the most common melanoma subtype in people with dark skin, including African-American patients. Final Answer: C"
+  },
+  {
+    "idx": 83,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "Bilateral shoulder stiffness with elevated inflammatory markers suggests polymyalgia rheumatica, which is associated with giant cell arteritis and warrants screening for jaw claudication. Final Answer: A"
+  },
+  {
+    "idx": 84,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "Cyclic pelvic pain with painful defecation and infertility despite normal tubal imaging is characteristic of ectopic endometrial tissue. Final Answer: C"
+  },
+  {
+    "idx": 85,
+    "gold": "B",
+    "pred": "B",
+    "correct": 1,
+    "answer": "Fever, a prosthetic tricuspid valve, and splinter hemorrhages suggest infective endocarditis, which is established by finding friable vegetations attached to the valve. Final Answer: B"
+  },
+  {
+    "idx": 86,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "Cyclic pelvic pain, dyspareunia, and rectovaginal tenderness suggest endometriosis, and laparoscopy is indicated when symptoms persist despite treatment despite normal ultrasonography. Final Answer: C"
+  },
+  {
+    "idx": 87,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "His LDL cholesterol of 186 mg/dL, together with premature coronary disease in a first-degree relative and other cardiovascular risk factors, warrants statin therapy. Final Answer: C"
+  },
+  {
+    "idx": 88,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "A high-speed deceleration injury with a widened mediastinum, depressed left mainstem bronchus, and rightward deviation of the nasogastric tube is most consistent with traumatic thoracic aortic rupture. Final Answer: C"
+  },
+  {
+    "idx": 89,
+    "gold": "B",
+    "pred": "B",
+    "correct": 1,
+    "answer": "Her findings indicate Graves disease, and propylthiouracil is preferred during the first trimester to avoid methimazole-associated embryopathy. Final Answer: B"
+  },
+  {
+    "idx": 90,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "Lateral-spined eggs with eosinophilia and periportal fibrosis indicate *Schistosoma mansoni* infection acquired through freshwater exposure involving snails. Final Answer: D"
+  },
+  {
+    "idx": 91,
+    "gold": "B",
+    "pred": "B",
+    "correct": 1,
+    "answer": "Iron deficiency can be masked by compensatory erythrocytosis in tetralogy of Fallot, so a normal hemoglobin does not exclude iron deficiency anemia. Final Answer: B"
+  },
+  {
+    "idx": 92,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "Acute fluctuating confusion with inattention and sleep\u2013wake reversal after surgery is characteristic of delirium. Final Answer: C"
+  },
+  {
+    "idx": 93,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "The cervical \u201cclunk\u201d with upper motor neuron signs suggests atlantoaxial instability, and her symmetric hand deformities point to rheumatoid arthritis as the predisposing condition; Final Answer: D"
+  },
+  {
+    "idx": 94,
+    "gold": "C",
+    "pred": "C",
+    "correct": 1,
+    "answer": "Muffled heart sounds, jugular venous distention, and persistent hypotension after penetrating chest trauma indicate cardiac tamponade, which causes pulsus paradoxus\u2014a fall in systolic pressure of >10 mmHg during inspiration. Final Answer: C"
+  },
+  {
+    "idx": 95,
+    "gold": "D",
+    "pred": "D",
+    "correct": 1,
+    "answer": "Bilateral renal masses, early-onset resistant hypertension, and a family history of kidney failure suggest autosomal dominant polycystic kidney disease, which warrants screening for intracranial aneurysms with MR angiography. Final Answer: D"
+  },
+  {
+    "idx": 96,
+    "gold": "A",
+    "pred": "A",
+    "correct": 1,
+    "answer": "Her pulmonary embolism and persistently normal aPTT after intravenous heparin suggest inherited antithrombin deficiency, which is autosomal dominant. Final Answer: A"
+  },
+  {
+    "idx": 97,
+    "gold": "B",
+    "pred": "B",
+    "correct": 1,
+    "answer": "Neisseria gonorrhoeae alters its pili and other surface antigens, allowing reinfection despite prior exposure; this is antigenic variation. Final Answer: B"
+  },
+  {
+    "idx": 98,
+    "gold": "B",
+    "pred": "B",
+    "correct": 1,
+    "answer": "Cervical immobilization is indicated immediately to prevent movement of a potentially injured spine before diagnostic imaging. Final Answer: B"
+  },
+  {
+    "idx": 99,
+    "gold": "B",
+    "pred": "B",
+    "correct": 1,
+    "answer": "Bromocriptine is a dopamine agonist that lowers prolactin, whereas haloperidol, fluphenazine, and risperidone can cause hyperprolactinemia, galactorrhea, and decreased libido; Final Answer: B"
+  }
+]

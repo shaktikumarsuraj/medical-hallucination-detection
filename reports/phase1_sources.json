@@ -1,0 +1,28 @@
+{
+  "pubmedqa_pqa_labeled": {
+    "status": "OK",
+    "rows": 1000
+  },
+  "pubmedqa_pqa_artificial": {
+    "status": "OK",
+    "rows": 211269
+  },
+  "scifact_official": {
+    "status": "OK",
+    "dir": "c:\\Users\\acer\\Desktop\\minor\\med_hallucination_rag\\data/raw/scifact"
+  },
+  "healthver": {
+    "train.jsonl": {
+      "status": "ERR",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "dev.jsonl": {
+      "status": "ERR",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "test.jsonl": {
+      "status": "ERR",
+      "error": "HTTP Error 404: Not Found"
+    }
+  }
+}

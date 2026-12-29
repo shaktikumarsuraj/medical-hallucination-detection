@@ -1,0 +1,702 @@
+[
+  {
+    "pmid": "17076590",
+    "gold": "maybe",
+    "pred": "yes",
+    "correct": 0,
+    "answer": "Yes, the intervention altered prescribing behavior: COX-2 NSAID prescribing decreased, while prescribing of nonsedating antihistamines and PPIs increased [DOC 1].  \nFinal Verdict: yes"
+  },
+  {
+    "pmid": "18239988",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes\u2014routine markers, especially MCV and the AST/ALT ratio, helped distinguish alcoholic from nonalcoholic steatohepatitis, with the combined model showing an AUC of 0.92 [DOC 1]. MCV was elevated in many ASH patients and normal in all NASH patients [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "24446763",
+    "gold": "no",
+    "pred": "no",
+    "correct": 1,
+    "answer": "No, the study found no statistically significant differences in fetal biometric measurements compared with those from 35 years earlier [DOC 1].  \nFinal Verdict: no"
+  },
+  {
+    "pmid": "23601294",
+    "gold": "no",
+    "pred": "no",
+    "correct": 1,
+    "answer": "No; CT attenuation values varied between scanner models for some stone types, and many stone types could not be reliably distinguished because their values overlapped [DOC 1]. Final Verdict: no"
+  },
+  {
+    "pmid": "10575390",
+    "gold": "no",
+    "pred": "maybe",
+    "correct": 0,
+    "answer": "Findings are mixed: one study found no significant adherence difference between colposcopy and repeat-Pap recommendations, while another reported fewer missed follow-ups for colposcopy [DOC 1] [DOC 2]. Final Verdict: maybe"
+  },
+  {
+    "pmid": "21402341",
+    "gold": "no",
+    "pred": "no",
+    "correct": 1,
+    "answer": "No, routine carotid screening before CABG does not appear necessary; selective screening can focus on patients with risk factors such as peripheral vascular disease, carotid bruit, diabetes, older age, or prior cerebrovascular disease [DOC 1]. Severe asymptomatic carotid stenosis was not associated with higher in-hospital stroke or mortality in another study [DOC 3]. Final Verdict: no"
+  },
+  {
+    "pmid": "18388848",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, having a regular clinician is associated with higher reported interpersonal quality of preventive care, although it was not associated with better anticipatory-guidance content after adjustment [DOC 1]. Findings on continuity of care also support higher parent-reported provider and clinic quality [DOC 3]. Final Verdict: yes"
+  },
+  {
+    "pmid": "22955530",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, some type II supracondylar humerus fractures can be treated successfully without surgery, particularly those without rotational deformity or coronal angulation and with a shaft-condylar angle greater than 15\u00b0 [DOC 1].  \nFinal Verdict: yes"
+  },
+  {
+    "pmid": "10135926",
+    "gold": "yes",
+    "pred": "no",
+    "correct": 0,
+    "answer": "In the helicopter, intubations took significantly longer, but the rate of correct tube placement was not significantly different from the control setting [DOC 1]. Thus, the findings do not show that intubation efficacy was impaired. Final Verdict: no"
+  },
+  {
+    "pmid": "22023714",
+    "gold": "no",
+    "pred": "no",
+    "correct": 1,
+    "answer": "No; the study found no significant differences in any quality-of-life dimension or total score between women who had vaginal and cesarean deliveries [DOC 1]. Final Verdict: no"
+  },
+  {
+    "pmid": "22211919",
+    "gold": "maybe",
+    "pred": "yes",
+    "correct": 0,
+    "answer": "Yes, *Actinobaculum schaalii* was detected by both culture and PCR at high levels in two children with urinary tract infections and abundant urinary leukocytes [DOC 1]. This supports it as a cause of UTI in children. Final Verdict: yes"
+  },
+  {
+    "pmid": "15502995",
+    "gold": "no",
+    "pred": "no",
+    "correct": 1,
+    "answer": "No: physicians\u2019 adoption of one drug class was poorly associated with adoption of others, suggesting early adoption is not a consistent personal trait [DOC 1]. Final Verdict: no"
+  },
+  {
+    "pmid": "19130332",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, zeolite (QuikClot) reduced total blood loss in the swine arterial-injury study [DOC 1]. It also produced significant heat and mild nerve-tissue changes [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "24183388",
+    "gold": "maybe",
+    "pred": "yes",
+    "correct": 0,
+    "answer": "Yes, the Hawkins sign predicted necrosis in this study: none of the 12 patients with the sign developed avascular necrosis, while four patients without it did [DOC 1]. The association was statistically significant (P = .03) [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "7482275",
+    "gold": "no",
+    "pred": "no",
+    "correct": 1,
+    "answer": "The study found no mortality benefit from hyperbaric oxygen and reported more surgical debridements in the HBO group, so it does not support HBO as an indication for necrotizing fasciitis [DOC 1]. Final Verdict: no"
+  },
+  {
+    "pmid": "25691513",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes\u2014children with cochlear implants were significantly less accurate than typically developing children at identifying musical emotions and movements, though children with ASD showed no significant difference [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "23337545",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, the case links AFOP with severe aplastic anemia and reports lung lesions shrinking after immunosuppressive therapy, supporting immune dysregulation as a possible explanation [DOC 1]. This is suggestive, not definitive, evidence from a single case. Final Verdict: yes"
+  },
+  {
+    "pmid": "18086459",
+    "gold": "yes",
+    "pred": "maybe",
+    "correct": 0,
+    "answer": "PIPE was associated with later interictal psychotic episodes in univariate analysis, but the association was no longer significant after multivariate adjustment [DOC 1]. Thus, the study does not establish PIPE as an independent predictor. Final Verdict: maybe"
+  },
+  {
+    "pmid": "12769830",
+    "gold": "no",
+    "pred": "no",
+    "correct": 1,
+    "answer": "No; tumor depth has no major prognostic effect when tumor grade and size are considered, and poorer outcomes for some deep tumors were explained by their larger size [DOC 1]. Final Verdict: no"
+  },
+  {
+    "pmid": "21745056",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes; Pathway students showed significantly different confidence ratings in Years 2, 3, and 4, with qualitative findings supporting this result [DOC 1]. The findings suggest the curriculum influenced students\u2019 confidence in working with culturally diverse populations. Final Verdict: yes"
+  },
+  {
+    "pmid": "1571683",
+    "gold": "maybe",
+    "pred": "yes",
+    "correct": 0,
+    "answer": "Yes, community vaccine storage was often inadequate: only 16 of 40 respondents knew the correct conditions, and six of eight monitored practices exposed vaccines to subzero or elevated temperatures [DOC 1].  \nFinal Verdict: yes"
+  },
+  {
+    "pmid": "21658267",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, improvements in service coverage were associated with reductions in under-five mortality, most strongly for clinical services [DOC 1]. Outreach and family/community services showed associations for some measures, though findings varied by service and population [DOC 1].  \nFinal Verdict: yes"
+  },
+  {
+    "pmid": "26606599",
+    "gold": "maybe",
+    "pred": "yes",
+    "correct": 0,
+    "answer": "Yes; longer ICU and non-ICU stays were associated with increased HO, although injury severity score itself was not [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "10158597",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, a dedicated discharge coordinator improved the discharge-planning process and reduced problems patients experienced after discharge [DOC 1]. It did not improve timely community-service provision or bed-use efficiency [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "27643961",
+    "gold": "no",
+    "pred": "no",
+    "correct": 1,
+    "answer": "Comorbid adolescent MD/AUD was initially associated with higher adult depression rates than AUD-only and marginally higher rates than MD-only, but the difference from MD-only was no longer significant after adjustment for childhood factors [DOC 1]. Thus, comorbidity was not shown to independently lead to poorer depression outcomes. Final Verdict: no"
+  },
+  {
+    "pmid": "15477551",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, the cases suggest chronic progressive cervical myelopathy may be a variant form of HAM/TSP, though the evidence is limited to four patients [DOC 1]. Two of three evaluated patients also had virologic and immunologic features indicating high HAM/TSP risk [DOC 1].  \nFinal Verdict: yes"
+  },
+  {
+    "pmid": "20187289",
+    "gold": "no",
+    "pred": "maybe",
+    "correct": 0,
+    "answer": "Findings are mixed: prescription-based estimates greatly exceeded survey estimates in young children [DOC 1], while Swedish medication records had a high positive predictive value for asthma [DOC 2]. Final Verdict: maybe"
+  },
+  {
+    "pmid": "26686513",
+    "gold": "maybe",
+    "pred": "yes",
+    "correct": 0,
+    "answer": "Yes, cycloplegic autorefraction is important in young adults because non-cycloplegic measurements differed by an average of 0.68 D, with larger differences in hyperopes [DOC 1]. It can prevent meaningful refractive error from being missed. Final Verdict: yes"
+  },
+  {
+    "pmid": "9792366",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, Jamaica\u2019s HIV/STD control efforts appear to be making a difference: syphilis and congenital syphilis declined, condom use increased, and AIDS incidence rose only marginally in recent years [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "27554179",
+    "gold": "no",
+    "pred": "no",
+    "correct": 1,
+    "answer": "Routine station 9 lymph node dissection appears unnecessary for most primary lung cancer patients, as metastasis was uncommon and omission rarely affected staging or survival [DOC 1].  \nFinal Verdict: no"
+  },
+  {
+    "pmid": "23587089",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, there is room for improvement: although most Dutch primary schools reported having a food policy, its rules were often unclear, and some parents wanted stronger enforcement [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "25859857",
+    "gold": "no",
+    "pred": "no",
+    "correct": 1,
+    "answer": "No; NACT was not associated with a significant difference in lymph-node metastasis patterns compared with primary surgery [DOC 1]. Although responsive tumors had lower metastasis rates in most nodal groups, the findings do not clearly support reducing lymphadenectomy extent [DOC 1]. Final Verdict: no"
+  },
+  {
+    "pmid": "26852225",
+    "gold": "no",
+    "pred": "yes",
+    "correct": 0,
+    "answer": "Yes, adjustment for reporting heterogeneity can matter: after correction, sex was no longer significantly associated with sleep-related problems [DOC 1]. Although the changes were modest, the findings support accounting for differences in how people report symptoms [DOC 1].  \nFinal Verdict: yes"
+  },
+  {
+    "pmid": "12913878",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, Nd:YAG laser-induced thermotherapy caused localized BBB disruption in rat brains and enabled paclitaxel to cross into brain tissue [DOC 1]. This supports the proposed approach, though the abstract does not demonstrate glioma-treatment efficacy. Final Verdict: yes"
+  },
+  {
+    "pmid": "10381996",
+    "gold": "no",
+    "pred": "no",
+    "correct": 1,
+    "answer": "No; clinicians failed to suspect 61% of ACS cases before imaging, with only 39% sensitivity [DOC 1]. These findings support using chest radiography to detect ACS in febrile patients with sickle cell disease. Final Verdict: no"
+  },
+  {
+    "pmid": "22428608",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, corrected QT dispersion was strongly correlated with left ventricular hypertrophy and predicted it with 92.9% sensitivity and 98.2% specificity at a 60 ms cutoff [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "17220021",
+    "gold": "yes",
+    "pred": "no",
+    "correct": 0,
+    "answer": "No increase is demonstrated; the study found a GBS carrier rate of 16% among pregnant women in western Galilee, with no difference by gestational age [DOC 1]. Final Verdict: no"
+  },
+  {
+    "pmid": "22012962",
+    "gold": "yes",
+    "pred": "no",
+    "correct": 0,
+    "answer": "The apparent mortality benefit of marriage was stronger for men, but the gender difference disappeared after adjustment for living arrangements [DOC 1]. Thus, the association did not vary by gender independently of living arrangement.  \nFinal Verdict: no"
+  },
+  {
+    "pmid": "21080127",
+    "gold": "maybe",
+    "pred": "no",
+    "correct": 0,
+    "answer": "No; implant retention had lower infection control than two-stage revision both after initial treatment (31% vs. 59%) and at latest follow-up (81% vs. 91%) [DOC 1]. Final Verdict: no"
+  },
+  {
+    "pmid": "25887165",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, nasal tip sensation gradually returned after microfat grafting, with touch thresholds nearing preoperative levels by week 12 and paresthesia eventually disappearing [DOC 1].  \nFinal Verdict: yes"
+  },
+  {
+    "pmid": "19268855",
+    "gold": "no",
+    "pred": "no",
+    "correct": 1,
+    "answer": "Whole-lesion curve distribution analysis did not significantly improve diagnostic accuracy over the most suspect curve, although combined data had the highest numerical accuracy [DOC 1]. The findings do not establish that whole-lesion analysis is necessary.  \nFinal Verdict: no"
+  },
+  {
+    "pmid": "19302863",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "In the rat study, cyanoacrylate anastomoses had comparable bursting strength and better hydroxyproline levels and procedure times than sutured anastomoses [DOC 1]. These findings support it as a promising alternative, though reliability in humans is not established. Final Verdict: yes"
+  },
+  {
+    "pmid": "11729377",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes; living-related transplantation still appears to offer benefits, with higher observed patient and graft survival and lower primary nonfunction than split-liver transplantation [DOC 1]. These findings support a continuing role for it, although several other outcomes were similar. Final Verdict: yes"
+  },
+  {
+    "pmid": "22900881",
+    "gold": "no",
+    "pred": "no",
+    "correct": 1,
+    "answer": "No; pulpotomy can have good short-term success, but follow-up evidence is limited, and some treated teeth required further treatment [DOC 1] [DOC 2]. It should not be considered a guaranteed permanent treatment. Final Verdict: no"
+  },
+  {
+    "pmid": "9363244",
+    "gold": "yes",
+    "pred": "no",
+    "correct": 0,
+    "answer": "No, occupational nuclear power plant exposure was not more common among infertile couples than fertile controls [DOC 1]. Although exposed workers had more temporary abnormal spermiograms, these were not linked to radiation dose [DOC 1]. Final Verdict: no"
+  },
+  {
+    "pmid": "27615402",
+    "gold": "maybe",
+    "pred": "no",
+    "correct": 0,
+    "answer": "Familial drinking levels were not meaningfully associated with offspring drinking ten years later, though offspring from abstaining families drank less [DOC 1]. The evidence therefore does not clearly support persistent transmission into young adulthood. Final Verdict: no"
+  },
+  {
+    "pmid": "26578404",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, intravenous opioid patient-controlled therapy reduced reported breathlessness in this small pilot study, and all 12 patients assessed on Day 3 reported relief [DOC 1]. These findings support it as a promising option, though larger studies are needed. Final Verdict: yes"
+  },
+  {
+    "pmid": "15280782",
+    "gold": "no",
+    "pred": "maybe",
+    "correct": 0,
+    "answer": "Findings are mixed: the Swiss HIV cohort found no increase in unsafe sex, while a study of HIV-infected homosexual men found increased risky sex with casual partners [DOC 1] [DOC 2]. Final Verdict: maybe"
+  },
+  {
+    "pmid": "12836106",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, in blunt trauma patients, the leukocyte count correlated positively with ISS and negatively with GCS and RTS [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "11411430",
+    "gold": "maybe",
+    "pred": "yes",
+    "correct": 0,
+    "answer": "Yes\u2014more than six baseline antral follicles was associated with a higher pregnancy rate, even after controlling for age and basal FSH [DOC 1]. This supports antral follicle assessment as an additional predictor; Final Verdict: yes"
+  },
+  {
+    "pmid": "12098035",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes; care by laparoscopic specialists was associated with significantly higher success of laparoscopic treatment, though complications were similar and specialist status did not independently predict hospital stay [DOC 1].  \nFinal Verdict: yes"
+  },
+  {
+    "pmid": "21481154",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes\u2014survival improved from 2000 onward after multidisciplinary-care guidance was adopted, alongside a shift of major surgery to specialist centres [DOC 1]. This supports an effect of centralised care, though the observational study cannot establish causation; Final Verdict: yes"
+  },
+  {
+    "pmid": "21756515",
+    "gold": "maybe",
+    "pred": "no",
+    "correct": 0,
+    "answer": "No, solid culture had little influence on clinical decisions: only two patients started treatment based on culture results, and treatment was modified for four after DST results [DOC 1]. Final Verdict: no"
+  },
+  {
+    "pmid": "14978612",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, PET changed management in 8 of 46 patients with primary rectal cancer, including cancellation of surgery in six and changes to radiotherapy fields in two [DOC 1]. Available follow-up confirmed the appropriateness of those PET-driven changes [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "25394614",
+    "gold": "maybe",
+    "pred": "yes",
+    "correct": 0,
+    "answer": "Yes\u2014randomized and meta-analysis findings associate early/prophylactic surfactant with lower mortality and chronic lung disease, although a regional cohort found little or no adjusted effect [DOC 2] [DOC 3] [DOC 1].  \nFinal Verdict: yes"
+  },
+  {
+    "pmid": "26548832",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Phone interviews and clinic self-surveys produced highly correlated PRO scores, with no significant differences in baseline pain or functional disability [DOC 1]. The findings indicate the two methods measure the same thing. Final Verdict: yes"
+  },
+  {
+    "pmid": "19482903",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, treadmill-measured peak oxygen uptake generally reflected maximum oxygen uptake: most children met exercise criteria, and peak and supramaximal values did not differ significantly [DOC 1]. Five children did show improvement during supramaximal testing [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "22694248",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, a porcine model can simulate retroperitoneoscopic nephrectomy from creating the retroperitoneal space through completion [DOC 1]. The study estimated an experimental learning curve of eight cases [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "20082356",
+    "gold": "maybe",
+    "pred": "yes",
+    "correct": 0,
+    "answer": "Yes; direct mesocolon invasion was associated with worse curability, nodal disease, and survival than T3 gastric cancer, supporting its classification as T4 [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "22706226",
+    "gold": "maybe",
+    "pred": "yes",
+    "correct": 0,
+    "answer": "Yes; among asymptomatic endometrial cancer recurrences, imaging initiated further evaluation in 62.4% of cases, while clinical visits did so in 36.4% [DOC 1]. This suggests different follow-up modalities can play a role in detecting asymptomatic relapses. Final Verdict: yes"
+  },
+  {
+    "pmid": "17335331",
+    "gold": "yes",
+    "pred": "no",
+    "correct": 0,
+    "answer": "No; although the groups were similar in age and demographics, the TEAM sample had more prevalent mania symptoms, rapid cycling, psychosis, and suicidality, limiting its generalizability [DOC 1].  \nFinal Verdict: no"
+  },
+  {
+    "pmid": "22188074",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, baseline IADL disability predicted dementia at both 1-year (OR 2.20) and 2-year (OR 2.11) follow-up [DOC 1].  \nFinal Verdict: yes"
+  },
+  {
+    "pmid": "7497757",
+    "gold": "no",
+    "pred": "yes",
+    "correct": 0,
+    "answer": "Yes; thyroid hormone changes occurred similarly after both hypothermic and normothermic cardiopulmonary bypass [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "17179167",
+    "gold": "maybe",
+    "pred": "no",
+    "correct": 0,
+    "answer": "The findings do not support HPV as a meaningful risk factor for pterygium: only 4 of 90 samples were HPV-positive, all for type 6, and those cases were negative by DNA in situ hybridization [DOC 1]. Final Verdict: no"
+  },
+  {
+    "pmid": "9488747",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "The findings support a possible pediatric water-induced urticaria-like condition: all six infants had dermographism, and histamine rose after bathing in the two tested [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "27050489",
+    "gold": "yes",
+    "pred": "maybe",
+    "correct": 0,
+    "answer": "Obesity was common among patients with idiopathic misty mesentery (67.5%), but the abstract reports no comparison group or evidence establishing it as the cause [DOC 1]. Final Verdict: maybe"
+  },
+  {
+    "pmid": "15125825",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes\u2014continuing sulfonylurea and metformin with insulin achieved similar HbA1c, with less weight gain and fewer hypoglycemic events, though treatment failures were numerically higher [DOC 1]. Overall, the findings lean toward continuing oral agents when starting insulin. Final Verdict: yes"
+  },
+  {
+    "pmid": "20602784",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, geographic scale matters: the proportion and location of significant breast cancer mortality disparities changed across census tracts, ZIP codes, and counties, and between relative and absolute measures [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "23588461",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes. Ascites volume and anthropometric measures were associated with mortality or rehospitalization in hospitalized alcoholic cirrhotics, supporting their assessment [DOC 1].  \nFinal Verdict: yes"
+  },
+  {
+    "pmid": "19459018",
+    "gold": "no",
+    "pred": "no",
+    "correct": 1,
+    "answer": "No; very high preoperative CA 19-9 was associated with poorer survival overall, but outcomes did not differ significantly between high and very high levels [DOC 1]. Patients whose CA 19-9 normalized after surgery had survival comparable to controls, so the findings do not support treating very high levels alone as a contraindication [DOC 1].  \nFinal Verdict: no"
+  },
+  {
+    "pmid": "21645374",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Mitochondrial dynamics change during PCD, and CsA treatment reduces perforations while making those dynamics resemble non-PCD cells [DOC 1]. These findings support a mitochondrial role in leaf remodeling during PCD; Final Verdict: yes"
+  },
+  {
+    "pmid": "23806388",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, postoperative nomograms predicted prostate cancer-specific mortality more accurately than biochemical recurrence [DOC 1]. They also significantly predicted aggressive recurrence and mortality. Final Verdict: yes"
+  },
+  {
+    "pmid": "25155638",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes; routinely offering influenza vaccination in office-based settings could reduce racial and ethnic disparities among adults. Eliminating missed vaccination opportunities in these settings was estimated to cut disparities by roughly half [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "25251991",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, emergency DBE was feasible in severe overt OGIB, with successful endoscopic treatment in 21 of 27 patients [DOC 1]. Real-time capsule viewing appropriately changed DBE management in four patients (25%) [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "24901580",
+    "gold": "yes",
+    "pred": "no",
+    "correct": 0,
+    "answer": "No; [DOC 1] evaluates 3-phase bone scintigraphy as a potential aid in choosing amputation levels, but does not establish it as a guideline method. Final Verdict: no"
+  },
+  {
+    "pmid": "22534881",
+    "gold": "no",
+    "pred": "yes",
+    "correct": 0,
+    "answer": "Yes, but the correlation is modest: overall agreement was 58.1% (\u03ba = 0.39) and varied by disease segment [DOC 1]. The radiographic transition zone is an imperfect indicator of the specimen\u2019s aganglionosis level. Final Verdict: yes"
+  },
+  {
+    "pmid": "16510651",
+    "gold": "no",
+    "pred": "no",
+    "correct": 1,
+    "answer": "No, low birth weight, short length, and small head circumference for gestational age were associated with increased risk of low intellectual performance even after socioeconomic adjustment and within-family comparisons [DOC 1]. These findings suggest the associations were not explained by those factors. Final Verdict: no"
+  },
+  {
+    "pmid": "11759976",
+    "gold": "no",
+    "pred": "no",
+    "correct": 1,
+    "answer": "No, the findings do not support routinely offering second-look laparotomy: survival was lower in the SLL group, and disease-free survival was not significantly better after a negative SLL [DOC 1]. Final Verdict: no"
+  },
+  {
+    "pmid": "17483607",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes; in guinea pigs, topical NAC-treated ears developed otorrhea by day 3, and only 40% of perforations had closed by day 9, compared with all control perforations [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "19504993",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, Fournier\u2019s gangrene remains dangerous: 5 of 14 patients died in this series despite treatment [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "18322741",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes; laparoscopic surgery was associated with lower odds of new-onset atrial fibrillation after foregut surgery (adjusted OR 0.09, p=0.04) [DOC 1]. This was an observational finding, but it clearly supports a lower risk. Final Verdict: yes"
+  },
+  {
+    "pmid": "8985020",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes; in Stage IV nasopharyngeal carcinoma, induction chemotherapy was associated with higher 5-year overall survival, freedom from relapse, and local control than no induction chemotherapy [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "16962519",
+    "gold": "no",
+    "pred": "no",
+    "correct": 1,
+    "answer": "Most uterine myomas decreased in volume during pregnancy: 55.1% in the first interval and 75% in the later interval [DOC 1]. Some did enlarge, but the findings do not support that myomas generally grow during pregnancy. Final Verdict: no"
+  },
+  {
+    "pmid": "11555508",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes; inhaled corticosteroid use was associated with differences in dyspnea perception during methacholine-induced bronchoconstriction, with the lowest perceived dyspnea in ICS-treated patients with airway obstruction [DOC 1]. The relationship varied with eosinophil counts and bronchial hyperresponsiveness [DOC 1].  \nFinal Verdict: yes"
+  },
+  {
+    "pmid": "18403944",
+    "gold": "maybe",
+    "pred": "yes",
+    "correct": 0,
+    "answer": "Two of 53 adults with confirmed celiac disease were considered to have developed gluten tolerance, based on normal immunological and biopsy findings while consuming gluten [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "24245816",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, lower trabecular bone mineral density was associated with reduced miniscrew primary stability, and trabecular properties correlated with stability measures [DOC 1].  \nFinal Verdict: yes"
+  },
+  {
+    "pmid": "28127977",
+    "gold": "no",
+    "pred": "no",
+    "correct": 1,
+    "answer": "No, serum leptin levels were not associated with overall survival in patients with advanced lung cancer [DOC 1]. The findings do not support serum leptin as a prognostic factor. Final Verdict: no"
+  },
+  {
+    "pmid": "22449464",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, overall general practice selection scores significantly correlated with both MRCGP examination components: AKT (r = 0.491) and CSA (r = 0.526) [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "24336869",
+    "gold": "maybe",
+    "pred": "yes",
+    "correct": 0,
+    "answer": "Yes; ambulance assault data identify violence hotspots and reveal areas not captured by police data, so they can inform targeted prevention efforts [DOC 1]. The study shows potential to support violence reduction, though it did not test whether sharing the data actually reduces violence [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "9854965",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes; in a cohort of 18 patients with motor neuron disease, three had dementia with impaired language and two others had aphasia, suggesting this association may be underrecognised [DOC 1].  \nFinal Verdict: yes"
+  },
+  {
+    "pmid": "17489316",
+    "gold": "maybe",
+    "pred": "no",
+    "correct": 0,
+    "answer": "VEGF expression was not shown to be associated with renal vein or vena cava invasion, but it independently predicted survival in pT3 RCC [DOC 1]. Thus, it was associated with survival but not both outcomes; Final Verdict: no"
+  },
+  {
+    "pmid": "27896825",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, the findings support reconsidering lobectomy for carefully selected children with very-low-risk thyroid cancer, as this group had no persistence or recurrence during follow-up [DOC 1]. The evidence is preliminary, so selection should be cautious. Final Verdict: yes"
+  },
+  {
+    "pmid": "20674150",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, the 2009 TNM classification independently predicted cancer-specific survival, but several substages had overlapping or heterogeneous outcomes [DOC 1]. These findings suggest further improvements are needed. Final Verdict: yes"
+  },
+  {
+    "pmid": "25986020",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, standardized catheter-care practices sustained a zero CLABSI rate for over 370 consecutive days, and later for over 600 days [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "9550200",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, a retrospective study found an association between lunar position and spontaneous delivery timing, especially among multiparous women, with deliveries clustering just after the full moon [DOC 1]. [DOC 2] does not address lunar position, and [DOC 3] concerns cystectomy outcomes. Final Verdict: yes"
+  },
+  {
+    "pmid": "26879871",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, depression diagnosis and antidepressant prescribing vary by location: higher neighbourhood ethnic density was associated with lower odds for several groups, while Black Caribbean patients showed a different pattern [DOC 1].  \nFinal Verdict: yes"
+  },
+  {
+    "pmid": "22117569",
+    "gold": "yes",
+    "pred": "yes",
+    "correct": 1,
+    "answer": "Yes, the advance care planning model was feasible to embed in the organizational structures of three community palliative care services [DOC 1]. Final Verdict: yes"
+  },
+  {
+    "pmid": "15631914",
+    "gold": "no",
+    "pred": "no",
+    "correct": 1,
+    "answer": "No; in selected patients with suspicious palpable axillary nodes, clinical assessment was often falsely positive, supporting sentinel lymph node biopsy rather than treating a clinically positive axilla as an absolute contraindication [DOC 1]. After neoadjuvant chemotherapy, however, biopsy had a higher false-negative rate in patients initially classified N1\u2013N2 [DOC 3]. Final Verdict: no"
+  },
+  {
+    "pmid": "26037986",
+    "gold": "maybe",
+    "pred": "yes",
+    "correct": 0,
+    "answer": "Yes\u2014emergency laparotomy had substantial mortality: 12% at 30 days and 25% at one year, with markedly higher rates among patients over 70 [DOC 1]. These findings support concern and the need to improve care. Final Verdict: yes"
+  },
+  {
+    "pmid": "23076787",
+    "gold": "no",
+    "pred": "no",
+    "correct": 1,
+    "answer": "No. China\u2019s 2009 cigarette tax increase did not raise retail prices because the STMA kept them unchanged [DOC 1]. Final Verdict: no"
+  }
+]

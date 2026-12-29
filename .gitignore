@@ -1,12 +1,15 @@
+@"
 venv/
 .venv/
 __pycache__/
-*.py[cod]
-.ipynb_checkpoints/
+*.pyc
 .env
-.env.*
-!.env.example
-models/*
-!models/.gitkeep
-.DS_Store
-Thumbs.db
+.ipynb_checkpoints/
+"@ | Out-File -Encoding utf8 .gitignore
+@"
+# External datasets and generated artifacts
+checkpoints/
+data/processed/
+data/raw/scifact/
+data/raw/scifact_data.tar.gz
+"@ | Add-Content .gitignore

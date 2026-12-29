@@ -1,0 +1,40 @@
+{
+  "counts": {
+    "pqa_train": 300,
+    "pqa_dev": 100,
+    "pqa_cal": 100,
+    "pqa_test": 500,
+    "sf_train": 884,
+    "sf_dev": 225,
+    "corpus_total": 50000,
+    "corpus_gold_or_scifact_docs": 6183,
+    "corpus_exact_duplicate_texts": 1
+  },
+  "pmid_overlaps": {
+    "train__vs__dev": 0,
+    "train__vs__cal": 0,
+    "train__vs__test": 0,
+    "dev__vs__cal": 0,
+    "dev__vs__test": 0,
+    "cal__vs__test": 0
+  },
+  "exact_text_overlaps": {
+    "pqa_train__vs__pqa_dev": 0,
+    "pqa_train__vs__pqa_cal": 0,
+    "pqa_train__vs__pqa_test": 0,
+    "pqa_train__vs__sf_train": 0,
+    "pqa_train__vs__sf_dev": 0,
+    "pqa_dev__vs__pqa_cal": 0,
+    "pqa_dev__vs__pqa_test": 0,
+    "pqa_dev__vs__sf_train": 0,
+    "pqa_dev__vs__sf_dev": 0,
+    "pqa_cal__vs__pqa_test": 0,
+    "pqa_cal__vs__sf_train": 0,
+    "pqa_cal__vs__sf_dev": 0,
+    "pqa_test__vs__sf_train": 0,
+    "pqa_test__vs__sf_dev": 0,
+    "sf_train__vs__sf_dev": 0
+  },
+  "near_duplicate_samples_ge_0_85_jaccard": [],
+  "limitation_note": "Corpus capped at 50,000 abstracts including gold/SciFact evidence plus sampled pqa_artificial contexts (excluding long_answer); HealthVer mirrors returned 404 in this run."
+}
